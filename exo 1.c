@@ -17,5 +17,7 @@ int main()
     printf ("LE PRODUIT EST:%d\n",PRODUIT);
     printf ("LE QUOTIENT EST:%2fn\n",QUOTIENT);
     printf ("LE RESTE DE LA DIVISION EST:%d",RESTE);
+    somme=somme+reste;
 return 0;
+
 }
